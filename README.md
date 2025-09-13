@@ -1,5 +1,3 @@
-تمام ✅
-دي نسخة كاملة من ملف **README.md** جاهزة للنسخ واللصق:
 
 ```markdown
 # 🎬 IMDB Sentiment Analysis
