@@ -1,5 +1,3 @@
-
-```markdown
 # 🎬 IMDB Sentiment Analysis
 
 This project implements a **Sentiment Analysis Model** on the IMDB movie reviews dataset.  
@@ -34,7 +32,7 @@ sentiment\_analysis\_imdb/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/sentiment_analysis_imdb.git
+   git clone https://github.com/mhmd-ebrahim-1/sentiment_analysis_imdb.git
    cd sentiment_analysis_imdb
 ````
 
@@ -111,9 +109,11 @@ python main.py --mode predict --text "The movie was fantastic!"
 ## 👨‍💻 Author
 
 * **Mohamed Ebrahim**
-  🔗 [LinkedIn](https://www.linkedin.com/in/mohamed-ebrahim-hamed)
-  🔗 [GitHub](https://github.com/mohamadx1)
+  🔗 [LinkedIn](https://www.linkedin.com/in/mhmd-ebrahim1)
+  🔗 [GitHub](https://github.com/mhmd-ebrahim-1)
 
 ```
 
-```
+## License
+MIT — see [LICENSE](LICENSE).
+
